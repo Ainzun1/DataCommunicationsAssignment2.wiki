@@ -8,8 +8,10 @@ Here is an example of a LAN
 ## WAN-Wide Area Network- 
 Is a type of connection that can connect multiple devices from different locations from around the world. WANs are provided by an Internet service provider, these ISP then lease their WANs to schools, homes and businesses. WANs are used by businesses as well, benefits for the business is so that an employee can share data and communicate with coworkers in the same organization. Businesses usually hire Certified Network Professionals to maintain these internal WANs. Without WANs organizations/ businesses would be restricted to a certain geographic area. If an employee needs to travel to a different country for business, then once they are out of range, they would be cut off from the information needed to complete the job. With WANs businesses can expand internationally and able to communicate between each branch. WANs are not just for businesses. With WANs we can communicate with anyone in the world. Imagine the silk road, information being passed by word of mouth and how slow it would take for that information to be passed on. WANs is like the silk road, except more efficient, faster and more reliable. Students benefit this greatly. Students can access books, articles, or any other type of information from around the world to help with their studies. As technology advances, the strain on WANs is starting to be seen more often, thus Software-Defined WANs was developed to further optimize the WAN connection. A SD-WAN controls and intelligently directs traffic on a WAN, which increases performance and productivity and decreases cost, which is everything a business could ask for. Some disadvantages of WANs are that it has a high set up Cost. Security is a draw back since there is a chance for unauthorized use, breaches, and theft can happen. Maintaining a WAN can be difficult so usually they are setup and maintained by Certified Network professionals. 
 Here is an example of a WAN
+
 ![WAN example](https://github.com/Ainzun1/DataCommunicationsAssignment2/blob/main/WAN_connections.jpg)
 The image below is SD-WAN diagram
+
 ![SD-WAN](https://github.com/Ainzun1/DataCommunicationsAssignment2/blob/main/SD-WAN-Architecture-Test.png)
 
 ## MAN- Metropolitan Area Network- 
@@ -21,11 +23,13 @@ Here is an example of a MAN
 ## HAN-Home Area Network- 
 As the name says, this network is for home use. This is a network made up of multiple devices in a home interacting with each other on the network. For example, cell phones, computers, televisions, game consoles, security systems and smart home devices. Wireless network is commonly used in HANs. The few things that would use a physical connection would be a desktop, video game console or anything that requires a stable and faster connection to the router as some speed is lost in a wireless connection. A modem is used to provide the connection from the ISP, a router is then used to manage the connection from the HAN to the WAN. Some advantages of a HAN is the sharing of info (phone to smart tv), security is usually easier to manage with software and passwords, management requires less effort, maintenance is low as well, and the biggest advantage is being in the comfort of your home.  Some disadvantages can be expensive if you use a lot of smart devices (smart devices usually cost more), slow connections if all the connections are being used (someone downloading a large file would interrupt someone using the internet for streaming), requires a high security ( someone gaining access to any device could provide access to personal information). 
 Here is an example of a HAN
+
 ![HAN diagram](https://github.com/Ainzun1/DataCommunicationsAssignment2/blob/main/home-area-network-lrg.png)
 
 
 ## PAN- Personal Area Network-
 As in the name, this network is within the range of an individual person so about 30 feet. Devices on this network is usually a computer, tablet, or a phone. PANs can be used wirelessly through Bluetooth, infrared and ultrawideband connections. Examples of a PAN are Body area network (Bluetooth headphones), offline network (connections like a wireless mouse, Bluetooth speakers, and printers), Home office (smaller and separate network from the rest of the home). Some advantages are high efficiency within a short network range, easy to set up and low maintenance. Some disadvantages are low network range, low data rates, incompatible devices. 
 Here is an example of a PAN
+
 ![PAN diagram](https://github.com/Ainzun1/DataCommunicationsAssignment2/blob/main/personal-area-network.png)
 
